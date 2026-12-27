@@ -1,5 +1,5 @@
 {
-  "fen": "rnbqkbnr/pppp1ppp/8/4P3/8/8/PPP1PPPP/RNBQKBNR b KQkq - 0 2",
+  "fen": "r1bqkbnr/pppp1ppp/2n5/4P3/8/8/PPP1PPPP/RNBQKBNR w KQkq - 1 3",
   "moves": [
     {
       "uci": "d2d4",
@@ -18,6 +18,12 @@
       "san": "dxe5",
       "by": "arham-sayyed",
       "at": "2026-09-27T15:11:55.211495+00:00"
+    },
+    {
+      "uci": "b8c6",
+      "san": "Nc6",
+      "by": "Awildgptappeared",
+      "at": "2026-12-27T16:21:48.978628+00:00"
     }
   ],
   "status": "active",

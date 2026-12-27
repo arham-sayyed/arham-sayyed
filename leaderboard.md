@@ -11,6 +11,6 @@
 --- VS ---
 
 **Black** ♟
-`[arham-sayyed](https://github.com/arham-sayyed)`
+`[arham-sayyed](https://github.com/arham-sayyed)` · `[Awildgptappeared](https://github.com/Awildgptappeared)`
 
 ---
